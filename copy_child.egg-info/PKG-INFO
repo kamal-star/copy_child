@@ -1,6 +1,11 @@
-Metadata-Version: 2.1
-Name: copy-child
+Metadata-Version: 2.4
+Name: copy_child
 Version: 0.0.1
 Summary: Created a duplicate entry in child table
 Author: Firsterp
 Author-email: support@firsterp.in
+Requires-Dist: frappe
+Dynamic: author
+Dynamic: author-email
+Dynamic: requires-dist
+Dynamic: summary
