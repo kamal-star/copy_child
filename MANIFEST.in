@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include copy_child *.css
+recursive-include copy_child *.csv
+recursive-include copy_child *.html
+recursive-include copy_child *.ico
+recursive-include copy_child *.js
+recursive-include copy_child *.json
+recursive-include copy_child *.md
+recursive-include copy_child *.png
+recursive-include copy_child *.py
+recursive-include copy_child *.svg
+recursive-include copy_child *.txt
+recursive-exclude copy_child *.pyc
